@@ -1,62 +1,40 @@
-# Backend Development
+# Backend_Development
 
-Welcome to my **Backend Development** repository. This repository contains a comprehensive collection of all theory lectures, assignments, and laboratory experiments completed as part of the B.Tech Computer Science and Engineering curriculum.
+**SAP ID:** 590018842
 
-## 👤 Student Profile
-* **Name:** Saloni Rana
-* **Course:** B.Tech Computer Science and Engineering (CSE)
-* **SAP ID:** 590018842
-* **Subject:** Backend Development
+---
+## Lab
+1. [Exp_01](./lab/Exp_01/)
+2. [Exp_05](./lab/lab/Exp_05/)
+3. [Exp_07](./lab/exp-07/)
+4. [Exp_08](./lab/exp08/)
+5. [Exp 12(A)](./lab/Exp12_A/)
+6. [Exp 12(B)](./lab/Exp12_B/)
+7. [Exp 13(A)](./lab/exp13a/)
+8. [Exp 15 - Django To-Do Application](./lab/exp15/Exp_15/)
 
-## 📌 Overview
-This repository serves as a centralized submission archive for all academic backend development coursework. The codebase covers Node.js fundamentals, HTTP request/response handling, RESTful APIs with FastAPI, session control, web storage, and containerized APIs with Docker.
+---
+## Theory
+1. [Assignment 1 - Notes App](./Theory/Assignment-1-Notes-App/)
+2. [Assignment 2 - PostgreSQL as SQL + NoSQL (JSONB)](./Theory/assignment2/assignment-2/)
+3. [Assignment 3](./Theory/Assignment3/)
+4. [L01 - Node.js Basics](./Theory/L01-Node.js-Basics/)
+5. [L04 - HTTP Requests and Responses](./Theory/L04-HTTP-Requests-and-Responses/)
+6. [L05 - RESTful APIs FastAPI](./Theory/L05-RESTful-APIs-FastAPI/)
+7. [L06 - Session Control](./Theory/L06-Session-Control/)
+8. [L07 - Web Storage](./Theory/L07-Web-Storage/)
+9. [L08 - Server-Side Rendering and Templating Engines](./Theory/Lec_08/lec-08/)
+10. [L13 - Introduction to Databases](./Theory/lec13/lec-13/)
+11. [L14B - Database Normalization](./Theory/lec14b/lec-14b/)
+12. [L15 - Data Modeling](./Theory/lec15/lec-15/)
+13. [L19 - Implementing RESTful APIs](./Theory/lec19/lec-19/)
+14. [L26 - Django Framework](./Theory/lec26/lec-26/)
+15. [L29 - Testing and Debugging Django Applications](./Theory/lec29/lec-29/)
+16. [L37 - Deployment Environments](./Theory/lec37/lec-37/)
+17. [L39 - Containerization and Docker Hands-on](./Theory/lec39/lec-39/student-docker-api/)
 
-## 🛠️ Tech Stack & Tools Used
-* **Languages:** JavaScript (Node.js), Python, HTML/CSS
-* **Frameworks:** Express.js, FastAPI
-* **Containerization & Tools:** Docker, Postman, Git & GitHub
-
-## 📂 Repository Structure
-The repository is organized into two main directories for easy navigation:
-
-```text
-BackendDevelopment/
-├── Backend_Development Lab/     # Hands-on practical lab experiments
-├── Theory/                      # Lecture notes, code examples, and assignments
-│   ├── L01-Node.js-Basics/
-│   ├── L04-HTTP-Requests-and-Responses/
-│   ├── L05-RESTful-APIs-FastAPI/
-│   ├── L06-Session-Control/
-│   ├── L07-Web-Storage/
-│   ├── Lec_08/ - Lec39/
-│   └── Assignment-1-Notes-App/ - Assignment3/
-└── README.md
-```
-
-* Browse the [**Theory Materials**](./Theory/README.md) or [**Backend Development Lab**](./Backend_Development%20Lab) folders directly.
-
-## 💻 How to Run the Projects Locally
-To run any of the theory examples or lab experiments on your local machine, follow these steps:
-
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com
-   ```
-2. **Navigate to the desired directory:**
-   ```bash
-   cd BackendDevelopment/Theory/L01-Node.js-Basics
-   ```
-3. **Install dependencies and run:**
-   * **For Node.js projects:**
-     ```bash
-     npm install
-     node index.js
-     ```
-   * **For Python / FastAPI projects:**
-     ```bash
-     pip install -r requirements.txt
-     uvicorn main:app --reload
-     ```
-
-## 📜 License
-This project is created for academic and educational purposes under the B.Tech CSE Backend Development course.
+---
+Name: Saloni Rana
+Batch: 04
+Specialization: Core  
+SAP ID: 590017276
