@@ -1,70 +1,62 @@
-**Backend_Development**
+# Backend Development
 
-Welcome to my Backend Development repository. This repository contains a comprehensive collection of all laboratory experiments completed as part of the B.Tech Computer Science and Engineering curriculum. 
+Welcome to my **Backend Development** repository. This repository contains a comprehensive collection of all theory lectures, assignments, and laboratory experiments completed as part of the B.Tech Computer Science and Engineering curriculum.
 
-👤 Student Profile
+## 👤 Student Profile
+* **Name:** Saloni Rana
+* **Course:** B.Tech Computer Science and Engineering (CSE)
+* **SAP ID:** 590018842
+* **Subject:** Backend Development
 
-*   **Name:** Saloni Rana
-*   **Course:** B.Tech Computer Science and Engineering (CSE)
-*   **SAP ID:** 590018842
-
-
- **Overview**
-
-This repository serves as a centralized submission platform for all academic backend development experiments. The codebase covers core backend concepts, API development, database management, server configuration, and server-side logic architecture.
+## 📌 Overview
+This repository serves as a centralized submission archive for all academic backend development coursework. The codebase covers Node.js fundamentals, HTTP request/response handling, RESTful APIs with FastAPI, session control, web storage, and containerized APIs with Docker.
 
 ## 🛠️ Tech Stack & Tools Used
-
-*   **Languages:** JavaScript (Node.js) / Python / Java *(Feel free to keep only the one you used)*
-*   **Frameworks:** Express.js / Django / Spring Boot
-*   **Databases:** MongoDB / MySQL / PostgreSQL
-*   **Tools:** Postman (for API testing), Git & GitHub
-
----
+* **Languages:** JavaScript (Node.js), Python, HTML/CSS
+* **Frameworks:** Express.js, FastAPI
+* **Containerization & Tools:** Docker, Postman, Git & GitHub
 
 ## 📂 Repository Structure
-
-The repository is organized by experiment numbers for easy navigation:
+The repository is organized into two main directories for easy navigation:
 
 ```text
-├── Experiment_01/      
-└── Experiment_12A/      
-└── Experiment_12B/      
+BackendDevelopment/
+├── Backend_Development Lab/     # Hands-on practical lab experiments
+├── Theory/                      # Lecture notes, code examples, and assignments
+│   ├── L01-Node.js-Basics/
+│   ├── L04-HTTP-Requests-and-Responses/
+│   ├── L05-RESTful-APIs-FastAPI/
+│   ├── L06-Session-Control/
+│   ├── L07-Web-Storage/
+│   ├── Lec_08/ - Lec39/
+│   └── Assignment-1-Notes-App/ - Assignment3/
+└── README.md
 ```
-*(Note: You can update the experiment names above to exactly match your college syllabus.)*
 
----
+* Browse the [**Theory Materials**](./Theory/README.md) or [**Backend Development Lab**](./Backend_Development%20Lab) folders directly.
 
 ## 💻 How to Run the Projects Locally
-
-To run any of the lab experiments on your local machine, follow these steps:
+To run any of the theory examples or lab experiments on your local machine, follow these steps:
 
 1. **Clone the repository:**
    ```bash
    git clone https://github.com
    ```
-
-2. **Navigate to the specific experiment directory:**
+2. **Navigate to the desired directory:**
    ```bash
-   cd Experiment-01
+   cd BackendDevelopment/Theory/L01-Node.js-Basics
    ```
-
-3. **Install the required dependencies:**
-   ```bash
-   npm install   # If using Node.js
-   # OR
-   pip install -r requirements.txt   # If using Python
-   ```
-
-4. **Start the development server:**
-   ```bash
-   npm start   # If using Node.js
-   # OR
-   python app.py   # If using Python
-   ```
-
----
+3. **Install dependencies and run:**
+   * **For Node.js projects:**
+     ```bash
+     npm install
+     node index.js
+     ```
+   * **For Python / FastAPI projects:**
+     ```bash
+     pip install -r requirements.txt
+     uvicorn main:app --reload
+     ```
 
 ## 📜 License
-
 This project is created for academic and educational purposes under the B.Tech CSE Backend Development course.
