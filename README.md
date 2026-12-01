@@ -1,17 +1,18 @@
-# Backend_Development
+# BackendDevelopment
 
 **SAP ID:** 590018842
 
 ---
 ## Lab
-1. [Exp_01](./lab/Exp_01/)
-2. [Exp_05](./lab/lab/Exp_05/)
-3. [Exp_07](./lab/exp-07/)
-4. [Exp_08](./lab/exp08/)
-5. [Exp 12(A)](./lab/Exp12_A/)
-6. [Exp 12(B)](./lab/Exp12_B/)
-7. [Exp 13(A)](./lab/exp13a/)
-8. [Exp 15 - Django To-Do Application](./lab/exp15/Exp_15/)
+1. [Exp 1](./lab/Exp%201/)
+2. [Experiment 5](./lab/Experiment%205/)
+3. [Experiment 07 - DOM](./lab/Experiment07_DOM/)
+4. [Experiment 08](./lab/Experiment08/)
+5. [Exp 12](./lab/Exp%2012/)
+6. [Exp 12B](./lab/Exp%2012B/)
+7. [Experiment 13A](./lab/Experiment13A/)
+8. [Experiment 15 - Django To-Do Application](./lab/Experiment15_Django_Todo_App/)
+9. [Backend Lab Exam](./lab/BackendLabExam/)
 
 ---
 ## Theory
@@ -24,17 +25,17 @@
 7. [L06 - Session Control](./Theory/L06-Session-Control/)
 8. [L07 - Web Storage](./Theory/L07-Web-Storage/)
 9. [L08 - Server-Side Rendering and Templating Engines](./Theory/Lec_08/lec-08/)
-10. [L13 - Introduction to Databases](./Theory/lec13/lec-13/)
-11. [L14B - Database Normalization](./Theory/lec14b/lec-14b/)
-12. [L15 - Data Modeling](./Theory/lec15/lec-15/)
-13. [L19 - Implementing RESTful APIs](./Theory/lec19/lec-19/)
-14. [L26 - Django Framework](./Theory/lec26/lec-26/)
-15. [L29 - Testing and Debugging Django Applications](./Theory/lec29/lec-29/)
-16. [L37 - Deployment Environments](./Theory/lec37/lec-37/)
-17. [L39 - Containerization and Docker Hands-on](./Theory/lec39/lec-39/student-docker-api/)
+10. [L13 - Introduction to Databases](./Theory/Lec13/lec-13/)
+11. [L14B - Database Normalization](./Theory/Lec14b/lec-14b/)
+12. [L15 - Data Modeling](./Theory/Lec15/lec-15/)
+13. [L19 - Implementing RESTful APIs](./Theory/Lec19/lec-19/)
+14. [L26 - Django Framework](./Theory/Lec26/lec-26/)
+15. [L29 - Testing and Debugging Django Applications](./Theory/Lec29/lec-29/)
+16. [L37 - Deployment Environments](./Theory/Lec37/lec-37/)
+17. [L39 - Containerization and Docker Hands-on](./Theory/Lec39/lec-39/student-docker-api/)
 
 ---
-Name: Saloni Rana
+Name: Saloni Rana 
 Batch: 04
 Specialization: Core  
-SAP ID: 590017276
+SAP ID: 590018842
