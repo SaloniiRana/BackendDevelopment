@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>FastAPI + Jinja2 SSR</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+  <div class="banner">
+    <img src="/static/images/logo.png" alt="Static Logo" width="48" height="48">
+    <div>
+      <h1>Student Dashboard (FastAPI + Jinja2)</h1>
+      <p>Current Server Date &amp; Time: <strong>{{ now }}</strong></p>
+    </div>
+  </div>
+
+  {% if students|length == 0 %}
+    <p>No students found.</p>
+  {% else %}
+    <p>Total students: {{ students|length }}</p>
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Name</th>
+          <th>Branch</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for student in students %}
+        <tr>
+          <td>{{ student.id }}</td>
+          <td>{{ student.name }}</td>
+          <td>{{ student.branch }}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  {% endif %}
+</body>
+</html>

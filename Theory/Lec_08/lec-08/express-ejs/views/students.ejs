@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Dashboard - EJS SSR</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <nav>
+    <a href="/">Students</a>
+    <a href="/about">About Course</a>
+  </nav>
+
+  <h1>Student List</h1>
+
+  <% if (students.length === 0) { %>
+    <p>No students found.</p>
+  <% } else { %>
+    <p>Total students: <strong><%= students.length %></strong></p>
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Name</th>
+          <th>Branch</th>
+        </tr>
+      </thead>
+      <tbody>
+        <% students.forEach((student, index) => { %>
+          <tr class="<%= index % 2 === 0 ? 'row-even' : 'row-odd' %>">
+            <td><%= student.id %></td>
+            <td><%= student.name %></td>
+            <td><%= student.branch %></td>
+          </tr>
+        <% }) %>
+      </tbody>
+    </table>
+  <% } %>
+</body>
+</html>

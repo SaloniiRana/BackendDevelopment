@@ -1,0 +1,48 @@
+CREATE TABLE
+INSERT 0 5
+       name        |       cpu        
+-------------------+------------------
+ ThinkPad E14      | Ryzen 7 7730U
+ Gaming Laptop Pro | Intel i7-14700HX
+(2 rows)
+
+                 name                  |      author      | pages 
+---------------------------------------+------------------+-------
+ Designing Data-Intensive Applications | Martin Kleppmann |   616
+(1 row)
+
+      name      | color 
+----------------+-------
+ Wireless Mouse | black
+(1 row)
+
+      name      
+----------------
+ Wireless Mouse
+(1 row)
+
+UPDATE 1
+      name      |                        attributes                        
+----------------+----------------------------------------------------------
+ Wireless Mouse | {"color": "black", "wireless": true, "discount_pct": 10}
+(1 row)
+
+                                             QUERY PLAN                                              
+-----------------------------------------------------------------------------------------------------
+ Seq Scan on products  (cost=0.00..12.38 rows=2 width=218) (actual time=0.011..0.012 rows=1 loops=1)
+   Filter: (attributes @> '{"wireless": true}'::jsonb)
+   Rows Removed by Filter: 4
+ Planning Time: 0.036 ms
+ Execution Time: 0.032 ms
+(5 rows)
+
+CREATE INDEX
+                                             QUERY PLAN                                             
+----------------------------------------------------------------------------------------------------
+ Seq Scan on products  (cost=0.00..1.06 rows=1 width=218) (actual time=0.010..0.011 rows=1 loops=1)
+   Filter: (attributes @> '{"wireless": true}'::jsonb)
+   Rows Removed by Filter: 4
+ Planning Time: 0.195 ms
+ Execution Time: 0.021 ms
+(5 rows)
+

@@ -1,0 +1,29 @@
+CREATE TABLE
+INSERT 0 5
+ id |     name     | branch |      email       | enrollment_date 
+----+--------------+--------+------------------+-----------------
+  1 | Aarav Sharma | CSE    | aarav@upes.ac.in | 2023-08-15
+  4 | Priya Nair   | CSE    | priya@upes.ac.in | 2024-03-22
+(2 rows)
+
+ id |    name    | branch |      email       | enrollment_date 
+----+------------+--------+------------------+-----------------
+  2 | Diya Verma | ECE    | diya@upes.ac.in  | 2024-02-10
+  4 | Priya Nair | CSE    | priya@upes.ac.in | 2024-03-22
+(2 rows)
+
+UPDATE 1
+ id |     name     | branch |      email       | enrollment_date 
+----+--------------+--------+------------------+-----------------
+  1 | Aarav Sharma | ECE    | aarav@upes.ac.in | 2023-08-15
+(1 row)
+
+DELETE 1
+ id |     name     | branch |      email       | enrollment_date 
+----+--------------+--------+------------------+-----------------
+  2 | Diya Verma   | ECE    | diya@upes.ac.in  | 2024-02-10
+  3 | Rohan Singh  | IT     | rohan@upes.ac.in | 2023-09-01
+  4 | Priya Nair   | CSE    | priya@upes.ac.in | 2024-03-22
+  1 | Aarav Sharma | ECE    | aarav@upes.ac.in | 2023-08-15
+(4 rows)
+

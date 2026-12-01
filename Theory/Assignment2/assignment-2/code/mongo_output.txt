@@ -1,0 +1,50 @@
+test> switched to db assignment2_mongo
+assignment2_mongo> true
+assignment2_mongo> 
+assignment2_mongo> ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... {
+  acknowledged: true,
+  insertedIds: {
+    '0': ObjectId('6b0e7379fcfe13c296964033'),
+    '1': ObjectId('6b0e7379fcfe13c296964034'),
+    '2': ObjectId('6b0e7379fcfe13c296964035'),
+    '3': ObjectId('6b0e7379fcfe13c296964036'),
+    '4': ObjectId('6b0e7379fcfe13c296964037')
+  }
+}
+assignment2_mongo> 
+assignment2_mongo> ... Uncaught:
+SyntaxError: Expecting Unicode escape sequence \uXXXX. (2:48)
+
+  1 | db.products.find(
+> 2 |   { category: "laptop", "attributes.ram_gb": { \$gte: 16 } },
+    |                                                 ^
+  3 |
+
+assignment2_mongo> ... Uncaught:
+SyntaxError: Missing semicolon. (1:16)
+
+> 1 |   { _id: 0, name: 1, "attributes.cpu": 1 }
+    |                 ^
+  2 | );
+  3 |
+
+assignment2_mongo> 
+assignment2_mongo> ... Uncaught:
+SyntaxError: Expecting Unicode escape sequence \uXXXX. (2:45)
+
+  1 | db.products.find(
+> 2 |   { category: "book", "attributes.pages": { \$gte: 500 } },
+    |                                              ^
+  3 |
+
+assignment2_mongo> ... Uncaught:
+SyntaxError: Missing semicolon. (1:16)
+
+> 1 |   { _id: 0, name: 1, "attributes.author": 1, "attributes.pages": 1 }
+    |                 ^
+  2 | );
+  3 |
+
+assignment2_mongo> 
+assignment2_mongo> ... ... ... [ { name: 'Wireless Mouse', attributes: { color: 'black' } } ]
+assignment2_mongo> 

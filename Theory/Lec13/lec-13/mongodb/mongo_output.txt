@@ -1,0 +1,1 @@
+bash: line 103: mongosh: command not found
